@@ -1,0 +1,1 @@
+import{c as r}from"./film.xXumrfm7.js";import{p as o,a as s}from"./film-player.dqnLzX7b.js";const a=document.querySelector("[data-df]"),e=a?.querySelector("[data-df-stage]");if(a&&e){const t=r(e);a.hasAttribute("data-cover")?o(a,t):s(a,t)}
