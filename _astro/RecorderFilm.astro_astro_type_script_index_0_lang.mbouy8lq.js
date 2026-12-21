@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["_astro/film.Dlp8NMoZ.js","_astro/film-utils.D4lVQhb2.js","_astro/curve.sgBzTzTl.js","_astro/explore.CRsc36Rb.js"])))=>i.map(i=>d[i]);
+import{_ as a}from"./preload-helper.BlTxHScW.js";import{p as s}from"./film-player.Buzynl0h.js";const e=document.querySelector("[data-rf]"),r=e?.querySelector("[data-rf-stage]");e&&r&&a(()=>import("./film.Dlp8NMoZ.js"),__vite__mapDeps([0,1,2,3])).then(async({createFilm:t})=>{const o=t(r);await o.ready,s(e,o,{finished:o.explore})}).catch(t=>{console.error(t),e.classList.add("is-photo")});
